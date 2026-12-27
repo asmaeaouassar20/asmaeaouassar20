@@ -8,11 +8,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=asmaeaouassar20&label=Profile%20views&color=0e75b6&style=flat" alt="asmaeaouassar20" /> </p>
 
-- 🔭 I’m currently working on **Java Projects**
+Hello! My name is Asmae. I studied computer science, and I currently work in the IT field. I enjoy sharing information and knowledge with others.
 
-- 🌱 I’m currently learning **Spring Boot**
-
- <br/> <br/>
+ <br/>
 
 <div style="border : 1px solid red;">
 
